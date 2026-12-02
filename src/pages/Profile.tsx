@@ -76,7 +76,7 @@ export default function Profile() {
         <button
           className="list-item link-row"
           onClick={() => {
-            if (confirm('همه‌ی داده‌های نمایشی پاک شود؟')) api.resetDemo();
+            api.resetDemo();
           }}
         >
           <RotateCcw size={18} />
